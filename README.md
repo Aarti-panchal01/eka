@@ -414,6 +414,23 @@ Written into the code as comments so they are not rediscovered:
 
 ---
 
+## The story
+
+**Why I built it.** I wanted a companion that remembers, and answers in a voice from where I live. It became my way to try every part of an AI product: data, training, memory, search, voice and the screens.
+
+**What I learned**
+
+- Fine-tuning wasn't needed: clear instructions already did as well as I could measure
+- A perfect score usually means the test is too easy
+- A field that never enters the app can't leak
+
+**With more time**
+
+- Fix the comparison so both setups use the same size of model
+- Test the memory with people using it for weeks
+
+**Where it stands.** Finished. The site is live. Its free server can be slow to wake, and some smaller models are switched off there to save memory.
+
 ## Built by
 
 **Aarti Panchal**
