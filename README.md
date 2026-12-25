@@ -439,7 +439,7 @@ C4GT DMP '26 Fellow
 
 [LinkedIn](https://linkedin.com/in/aarti-panchal) ·
 [GitHub](https://github.com/Aarti-panchal01) ·
-[Portfolio](https://aarti-panchal.site)
+[Portfolio](https://aarrtiiflux.me)
 
 Licensed under [MIT](LICENSE).
 
